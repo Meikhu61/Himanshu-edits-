@@ -1,0 +1,2465 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HIMANSHU EDITZ | High-Retention Reels &amp; Aesthetic Video Editor (@official_himanshu_01x)</title>
+  <meta name="description" content="HIMANSHU EDITZ (@official_himanshu_01x) — Video & Reel Editor based in Bachhrawan. 32.5K+ followers, 1,590+ posts. High-retention Instagram Reels, moody transitions, gym & lifestyle vlogs, and paid client edits." />
+  <meta name="theme-color" content="#09090b" />
+
+  <!-- Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #09090b;
+      --bg-surface: #111114;
+      --bg-elevated: #18181d;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(168, 85, 247, 0.45);
+      --text-primary: #fafafa;
+      --text-secondary: #a1a1aa;
+      --text-muted: #71717a;
+      --purple: #a855f7;
+      --purple-deep: #7e22ce;
+      --cyan: #22d3ee;
+      --cyan-deep: #0891b2;
+      --emerald: #10b981;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: clip;
+      position: relative;
+      min-height: 100dvh;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Anchor offset for sticky navbar on all screen sizes */
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
+    /* Ambient Editing Suite Glows & Subtle Grid */
+    .bg-grid-pattern {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 100%);
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 100%);
+      pointer-events: none;
+    }
+
+    .ambient-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(110px);
+      opacity: 0.22;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .orb-purple {
+      width: clamp(280px, 40vw, 560px);
+      height: clamp(280px, 40vw, 560px);
+      top: -140px;
+      left: -100px;
+      background: radial-gradient(circle, var(--purple), transparent 70%);
+    }
+    .orb-cyan {
+      width: clamp(260px, 36vw, 520px);
+      height: clamp(260px, 36vw, 520px);
+      top: 120px;
+      right: -120px;
+      background: radial-gradient(circle, var(--cyan), transparent 70%);
+    }
+
+    /* Fluid Container: Scales from mobile to ultrawide desktop */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-left: clamp(16px, 4vw, 36px);
+      padding-right: clamp(16px, 4vw, 36px);
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      overflow-wrap: break-word;
+    }
+
+    p, span, a {
+      overflow-wrap: break-word;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+      touch-action: manipulation;
+    }
+
+    img, video, svg {
+      max-width: 100%;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #ffffff 15%, #c084fc 55%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .mono-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+    }
+
+    .glass-card {
+      background: linear-gradient(180deg, rgba(24, 24, 29, 0.78) 0%, rgba(17, 17, 20, 0.92) 100%);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: var(--radius-lg);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    @media (hover: hover) {
+      .glass-card:hover {
+        border-color: var(--border-hover);
+        box-shadow: 0 18px 45px -18px rgba(168, 85, 247, 0.28);
+      }
+    }
+
+    /* Buttons (Responsive Touch & Desktop) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-weight: 600;
+      font-size: clamp(0.86rem, 1.5vw, 0.95rem);
+      min-height: 44px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      transition: all 0.25s ease;
+      text-align: center;
+      line-height: 1.25;
+      max-width: 100%;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #9333ea 0%, #06b6d4 100%);
+      color: #ffffff;
+      box-shadow: 0 0 24px rgba(147, 51, 234, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    @media (hover: hover) {
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 30px rgba(34, 211, 238, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        filter: brightness(1.06);
+      }
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(34, 211, 238, 0.5);
+        transform: translateY(-2px);
+      }
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: var(--text-primary);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 8px 13px;
+      font-size: 0.82rem;
+      border-radius: 10px;
+    }
+
+    /* Section Headings */
+    .section {
+      padding: clamp(52px, 7vw, 92px) 0;
+      position: relative;
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: clamp(28px, 4vw, 44px);
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3.8vw, 2.75rem);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .section-subtitle {
+      color: var(--text-secondary);
+      font-size: clamp(0.95rem, 1.6vw, 1.05rem);
+    }
+
+    /* 1. Top Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(9, 9, 11, 0.82);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      padding: 10px 0;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #9333ea, #22d3ee);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: #fff;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(0.88rem, 2vw, 1.04rem);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-handle {
+      font-family: var(--font-mono);
+      font-size: clamp(0.64rem, 1.5vw, 0.72rem);
+      color: var(--cyan);
+      opacity: 0.9;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: clamp(18px, 2.5vw, 32px);
+    }
+
+    .nav-links a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: #ffffff;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .nav-cta-text-short {
+      display: inline;
+    }
+    .nav-cta-text-full {
+      display: none;
+    }
+
+    @media (min-width: 440px) {
+      .nav-cta-text-short { display: none; }
+      .nav-cta-text-full { display: inline; }
+    }
+
+    .mobile-menu-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      flex-shrink: 0;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px clamp(16px, 4vw, 36px) 20px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(14, 14, 18, 0.98);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+
+    .mobile-drawer a:hover,
+    .mobile-drawer a:active {
+      background: rgba(255, 255, 255, 0.06);
+      color: #fff;
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .mobile-menu-btn,
+      .mobile-drawer {
+        display: none !important;
+      }
+    }
+
+    /* 2. Hero Section */
+    .hero {
+      padding: clamp(32px, 5vw, 76px) 0 clamp(44px, 6vw, 84px);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(32px, 5vw, 52px);
+      align-items: center;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1.24fr 0.76fr;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(168, 85, 247, 0.12);
+      border: 1px solid rgba(168, 85, 247, 0.34);
+      font-size: clamp(0.76rem, 1.5vw, 0.85rem);
+      font-weight: 600;
+      color: #e9d5ff;
+      margin-bottom: 18px;
+      max-width: 100%;
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      flex-shrink: 0;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.65; }
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 5vw, 4.1rem);
+      font-weight: 800;
+      line-height: 1.07;
+      margin-bottom: 18px;
+    }
+
+    .hero-subheadline {
+      font-size: clamp(0.96rem, 1.8vw, 1.15rem);
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 26px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .hero-cta-group .btn {
+      width: 100%;
+    }
+
+    @media (min-width: 560px) {
+      .hero-cta-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+      .hero-cta-group .btn {
+        width: auto;
+      }
+    }
+
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .stats-strip {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+      }
+    }
+
+    .stat-box {
+      background: rgba(17, 17, 20, 0.82);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: clamp(12px, 2vw, 16px);
+    }
+
+    .stat-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.18rem, 2.2vw, 1.42rem);
+      font-weight: 800;
+      color: #ffffff;
+      display: block;
+    }
+
+    .stat-label {
+      font-size: clamp(0.72rem, 1.4vw, 0.8rem);
+      color: var(--text-secondary);
+    }
+
+    /* Hero Right: Editor Timeline & Reel Mockup (Sized for Phone, Laptop & Desktop) */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+    }
+
+    .editor-frame {
+      width: 100%;
+      max-width: clamp(280px, 78vw, 355px);
+      background: linear-gradient(165deg, #16161d 0%, #0d0d11 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 12px;
+      box-shadow:
+        0 30px 70px -20px rgba(0, 0, 0, 0.85),
+        0 0 50px -15px rgba(168, 85, 247, 0.32);
+      position: relative;
+    }
+
+    @media (min-width: 960px) {
+      .editor-frame {
+        max-width: clamp(290px, 26vw, 365px);
+      }
+    }
+
+    .editor-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-secondary);
+      gap: 6px;
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+    .window-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    .hero-reel-screen {
+      aspect-ratio: 9 / 13;
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 22% 20%, rgba(168, 85, 247, 0.45), transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(34, 211, 238, 0.35), transparent 55%),
+        linear-gradient(180deg, #181822 0%, #09090d 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px;
+    }
+
+    .hero-reel-screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(255, 255, 255, 0.02) 0px,
+        rgba(255, 255, 255, 0.02) 1px,
+        transparent 1px,
+        transparent 4px
+      );
+      pointer-events: none;
+    }
+
+    .reel-pill-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .rec-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(9, 9, 11, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 4px 8px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: #fff;
+    }
+
+    .hero-reel-center {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .play-orb {
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(8px);
+      display: grid;
+      place-items: center;
+      color: #fff;
+    }
+
+    .hero-reel-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+    }
+
+    .hero-reel-sub {
+      font-size: 0.74rem;
+      color: var(--cyan);
+      font-family: var(--font-mono);
+    }
+
+    .timeline-box {
+      position: relative;
+      z-index: 2;
+      background: rgba(9, 9, 11, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .track-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      color: var(--text-muted);
+    }
+
+    .track-label {
+      width: 22px;
+      flex-shrink: 0;
+    }
+
+    .track-clips {
+      flex: 1;
+      height: 10px;
+      display: flex;
+      gap: 4px;
+    }
+
+    .clip-seg {
+      border-radius: 4px;
+      height: 100%;
+    }
+
+    /* 3. Filterable Edit Showcase ("Edit Vault") */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: clamp(0.8rem, 1.4vw, 0.88rem);
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      transition: all 0.22s ease;
+    }
+
+    .filter-btn:hover {
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .filter-btn.active {
+      color: #ffffff;
+      background: linear-gradient(135deg, rgba(147, 51, 234, 0.92), rgba(6, 182, 212, 0.88));
+      border-color: transparent;
+      box-shadow: 0 0 20px rgba(168, 85, 247, 0.35);
+    }
+
+    .vault-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 520px) {
+      .vault-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 880px) {
+      .vault-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (min-width: 1140px) {
+      .vault-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+    }
+
+    .edit-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 12px;
+      border-radius: 20px;
+    }
+
+    .edit-card.hidden {
+      display: none;
+    }
+
+    .reel-media-box {
+      position: relative;
+      aspect-ratio: 9 / 13.5;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #141419;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+
+    @media (min-width: 520px) {
+      .reel-media-box {
+        aspect-ratio: 9 / 16;
+      }
+    }
+
+    .vibe-moody {
+      background:
+        radial-gradient(circle at 75% 18%, rgba(168, 85, 247, 0.42), transparent 55%),
+        radial-gradient(circle at 20% 85%, rgba(236, 72, 153, 0.22), transparent 50%),
+        linear-gradient(180deg, #1b1226 0%, #09090c 100%);
+    }
+    .vibe-gym {
+      background:
+        radial-gradient(circle at 25% 20%, rgba(34, 211, 238, 0.36), transparent 55%),
+        radial-gradient(circle at 80% 75%, rgba(168, 85, 247, 0.32), transparent 50%),
+        linear-gradient(180deg, #121c24 0%, #09090c 100%);
+    }
+    .vibe-bike {
+      background:
+        radial-gradient(circle at 70% 25%, rgba(56, 189, 248, 0.42), transparent 52%),
+        radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.35), transparent 50%),
+        linear-gradient(180deg, #0f172a 0%, #09090c 100%);
+    }
+    .vibe-tech {
+      background:
+        radial-gradient(circle at 50% 25%, rgba(192, 132, 252, 0.4), transparent 55%),
+        radial-gradient(circle at 50% 85%, rgba(34, 211, 238, 0.3), transparent 50%),
+        linear-gradient(180deg, #161326 0%, #09090c 100%);
+    }
+    .vibe-client {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(16, 185, 129, 0.3), transparent 55%),
+        radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.38), transparent 55%),
+        linear-gradient(180deg, #101b1b 0%, #09090c 100%);
+    }
+
+    .reel-media-box img,
+    .reel-media-box video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .reel-overlay {
+      position: absolute;
+      inset: 0;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(180deg, rgba(9, 9, 11, 0.35) 0%, transparent 40%, rgba(9, 9, 11, 0.88) 100%);
+      transition: background 0.25s ease;
+    }
+
+    @media (hover: hover) {
+      .reel-media-box:hover .reel-overlay {
+        background: linear-gradient(180deg, rgba(9, 9, 11, 0.25) 0%, rgba(168, 85, 247, 0.14) 50%, rgba(9, 9, 11, 0.92) 100%);
+      }
+      .reel-media-box:hover .reel-center-play {
+        transform: translate(-50%, -50%) scale(1.08);
+        background: linear-gradient(135deg, rgba(168, 85, 247, 0.85), rgba(34, 211, 238, 0.85));
+        border-color: transparent;
+      }
+    }
+
+    .reel-top-tags {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .cat-pill {
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(9, 9, 11, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #f4f4f5;
+      backdrop-filter: blur(8px);
+    }
+
+    .views-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(34, 211, 238, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      color: #cffafe;
+    }
+
+    .reel-center-play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      backdrop-filter: blur(8px);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .reel-caption-area {
+      position: relative;
+      z-index: 2;
+    }
+
+    .reel-hook-quote {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.25;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    .reel-specs {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-secondary);
+    }
+
+    .edit-card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .edit-card-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .edit-card-desc {
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      line-height: 1.45;
+    }
+
+    .edit-card-actions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* 4. Editing Services & Packages */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 720px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .service-card {
+      padding: clamp(20px, 3vw, 30px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--purple), var(--cyan), transparent);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    @media (hover: hover) {
+      .service-card:hover::after {
+        opacity: 1;
+      }
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(34, 211, 238, 0.14));
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      color: var(--cyan);
+      margin-bottom: 16px;
+    }
+
+    .service-title {
+      font-size: clamp(1.15rem, 2vw, 1.3rem);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-desc {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin-bottom: 16px;
+    }
+
+    .service-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .service-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.87rem;
+      color: #d4d4d8;
+    }
+
+    .service-list svg {
+      color: var(--cyan);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    /* 5. Client Trust & Highlights ("Clients & Proof") */
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .highlights-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+      }
+    }
+
+    .highlight-card {
+      padding: clamp(20px, 2.5vw, 24px);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .story-ring {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      padding: 2.5px;
+      background: linear-gradient(135deg, #f43f5e, #a855f7, #22d3ee);
+      display: grid;
+      place-items: center;
+    }
+
+    .story-ring-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #0d0d11;
+      display: grid;
+      place-items: center;
+      color: #fff;
+    }
+
+    .highlight-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--purple);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .highlight-title {
+      font-size: 1.12rem;
+      font-weight: 700;
+    }
+
+    .highlight-text {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* FAQ Section */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      max-width: 880px;
+    }
+
+    .faq-item {
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      text-align: left;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(0.95rem, 1.8vw, 1.04rem);
+      color: #ffffff;
+      min-height: 54px;
+    }
+
+    .faq-icon {
+      transition: transform 0.25s ease;
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-content {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+
+    .faq-item.open .faq-content {
+      display: block;
+    }
+
+    /* 6. Booking & Contact Section */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 900px) {
+      .booking-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 24px;
+      }
+    }
+
+    .booking-info-card {
+      padding: clamp(22px, 3vw, 32px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      background:
+        radial-gradient(circle at 100% 0%, rgba(168, 85, 247, 0.16), transparent 55%),
+        radial-gradient(circle at 0% 100%, rgba(34, 211, 238, 0.12), transparent 55%),
+        rgba(17, 17, 20, 0.92);
+    }
+
+    .wa-number-box {
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .wa-number {
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 3vw, 1.55rem);
+      font-weight: 800;
+      color: #6ee7b7;
+      letter-spacing: 0.01em;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(168, 85, 247, 0.18);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      color: #e9d5ff;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: 0.84rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brief-builder-card {
+      padding: clamp(22px, 3vw, 32px);
+    }
+
+    .form-grid {
+      display: grid;
+      gap: 15px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: #d4d4d8;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      background: rgba(9, 9, 11, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 16px; /* Prevents iOS auto-zoom on focus */
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-select option {
+      background-color: #111114;
+      color: #ffffff;
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.14);
+    }
+
+    .form-textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .wa-preview-box {
+      background: rgba(9, 9, 11, 0.72);
+      border: 1px dashed rgba(255, 255, 255, 0.18);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    /* 7. Footer */
+    .footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 36px 0;
+      background: rgba(9, 9, 11, 0.95);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 768px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      width: 100%;
+    }
+
+    @media (min-width: 768px) {
+      .footer-links {
+        width: auto;
+      }
+    }
+
+    /* Modals (Mobile dvh safe & Laptop friendly) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 5, 7, 0.84);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(12px, 3vw, 24px);
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-panel {
+      width: 100%;
+      max-width: 680px;
+      max-height: 90dvh;
+      overflow-y: auto;
+      background: #111114;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 22px;
+      padding: clamp(18px, 3vw, 26px);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.85);
+      position: relative;
+      animation: modalIn 0.22s ease;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(12px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .modal-close {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .modal-preview-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .modal-reel-frame {
+      aspect-ratio: 9 / 14;
+      width: 100%;
+      max-width: 240px;
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .modal-preview-grid {
+        grid-template-columns: 230px 1fr;
+      }
+      .modal-reel-frame {
+        aspect-ratio: 9 / 16;
+        max-width: 100%;
+      }
+    }
+
+    .modal-reel-frame video,
+    .modal-reel-frame img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .spec-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 20px;
+    }
+
+    .spec-badge {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #e4e4e7;
+    }
+  </style>
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <div class="ambient-orb orb-purple" aria-hidden="true"></div>
+  <div class="ambient-orb orb-cyan" aria-hidden="true"></div>
+
+  <!-- 1. TOP NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="HIMANSHU EDITZ Home">
+        <div class="brand-icon">HE</div>
+        <div class="brand-text">
+          <span class="brand-name">HIMANSHU EDITZ</span>
+          <span class="brand-handle">@official_himanshu_01x</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#edits">Edits</a>
+        <a href="#services">Services</a>
+        <a href="#client-proof">Client Proof</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" onclick="openWaModal()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span class="nav-cta-text-short">Book</span>
+          <span class="nav-cta-text-full">Book on WhatsApp</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#edits" onclick="closeMobileMenu()">Edits</a>
+      <a href="#services" onclick="closeMobileMenu()">Services</a>
+      <a href="#client-proof" onclick="closeMobileMenu()">Client Proof</a>
+      <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
+      <a href="#book" onclick="closeMobileMenu()">Quick Brief</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>Reel Creator • 32.5K+ Followers • Bachhrawan</span>
+          </div>
+
+          <h1 class="hero-title">
+            High-Retention Reels &amp; <span class="gradient-text">Aesthetic Edits That Pop.</span>
+          </h1>
+
+          <p class="hero-subheadline">
+            Crafting scroll-stopping <strong>Instagram Reels</strong>, <strong>Daily Vlogs</strong>, <strong>Gym &amp; Lifestyle Edits</strong>, <strong>Moody/Aesthetic Transitions</strong>, and viral short-form storytelling engineered for maximum watch time.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20get%20an%20edit%20done!" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>DM Editing on WhatsApp (+91 95807 25426)</span>
+            </a>
+
+            <a href="#edits" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              <span>View Edit Showcase</span>
+            </a>
+          </div>
+
+          <!-- Stats Strip -->
+          <div class="stats-strip">
+            <div class="stat-box">
+              <span class="stat-value">32.5K+</span>
+              <span class="stat-label">Followers</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">1.5K+</span>
+              <span class="stat-label">Posts (1,590+)</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">2M+</span>
+              <span class="stat-label">Reach/Views Highlight</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" style="color: var(--cyan);">Paid Edits</span>
+              <span class="stat-label">Available Now</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual Editor Mockup -->
+        <div class="hero-visual">
+          <div class="editor-frame">
+            <div class="editor-topbar">
+              <div class="window-dots">
+                <span style="background:#ef4444;"></span>
+                <span style="background:#f59e0b;"></span>
+                <span style="background:#10b981;"></span>
+              </div>
+              <span>AE_PR_REEL_9x16</span>
+              <span style="color:var(--cyan);">60 FPS</span>
+            </div>
+
+            <!-- SWAP MEDIA HERE: Replace inner mockup with your featured reel <video autoplay muted loop playsinline src="your-reel.mp4"></video> -->
+            <div class="hero-reel-screen">
+              <div class="reel-pill-row">
+                <span class="rec-badge">
+                  <span style="width:7px;height:7px;border-radius:50%;background:#ef4444;"></span>
+                  4K • LUT ON
+                </span>
+                <span class="rec-badge" style="color:var(--cyan);">@official_himanshu_01x</span>
+              </div>
+
+              <div class="hero-reel-center">
+                <a href="#edits" class="play-orb" aria-label="Jump to Edit Vault">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </a>
+                <div class="hero-reel-title">Featured Reel Cut</div>
+                <div class="hero-reel-sub">Speed Ramp • SFX • Color Grade</div>
+              </div>
+
+              <div class="timeline-box">
+                <div class="track-row">
+                  <span class="track-label">V2</span>
+                  <div class="track-clips">
+                    <div class="clip-seg" style="width:28%;background:rgba(168,85,247,0.85);"></div>
+                    <div class="clip-seg" style="width:45%;background:rgba(34,211,238,0.75);"></div>
+                    <div class="clip-seg" style="width:27%;background:rgba(168,85,247,0.85);"></div>
+                  </div>
+                </div>
+                <div class="track-row">
+                  <span class="track-label">V1</span>
+                  <div class="track-clips">
+                    <div class="clip-seg" style="width:60%;background:rgba(124,58,237,0.6);"></div>
+                    <div class="clip-seg" style="width:40%;background:rgba(56,189,248,0.6);"></div>
+                  </div>
+                </div>
+                <div class="track-row">
+                  <span class="track-label">A1</span>
+                  <div class="track-clips">
+                    <div class="clip-seg" style="width:100%;background:linear-gradient(90deg,#10b981,#06b6d4,#a855f7);opacity:0.7;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FILTERABLE EDIT SHOWCASE ("EDIT VAULT") -->
+    <section id="edits" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 // Edit Vault</span>
+          <h2 class="section-title">Selected Reels &amp; <span class="gradient-text">Aesthetic Cuts</span></h2>
+          <p class="section-subtitle">
+            Browse edits by vibe. Tap any reel to inspect the breakdown or request the exact same editing style directly on WhatsApp.
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="Edit Categories">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="reels-vlogs">Reels &amp; Vlogs</button>
+          <button type="button" class="filter-btn" data-filter="moody-aesthetic">Moody &amp; Aesthetic</button>
+          <button type="button" class="filter-btn" data-filter="lifestyle-bikes-tech">Lifestyle &amp; Bikes/Tech</button>
+          <button type="button" class="filter-btn" data-filter="client-work">Client Work</button>
+        </div>
+
+        <!-- 8 Showcase Cards Grid -->
+        <div class="vault-grid" id="vaultGrid">
+
+          <!-- CARD 1 -->
+          <article class="glass-card edit-card" data-category="moody-aesthetic"
+            data-title="Love is Beautiful. But Money is Powerful!"
+            data-catlabel="Moody &amp; Aesthetic"
+            data-views="480K+ Views"
+            data-specs="60 FPS • Deep Teal/Purple LUT • Beat-Synced Riser SFX"
+            data-desc="Dark, high-contrast storytelling reel with moody color grading, clean kinetic typography, and impactful bass-drop transitions."
+            data-vibe="vibe-moody">
+            <div class="reel-media-box vibe-moody" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE: <img src="thumb1.jpg" alt="Moody Reel"> or <video src="reel1.mp4" muted loop playsinline></video> -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Moody &amp; Aesthetic</span>
+                  <span class="views-pill">480K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Love is Beautiful. But Money is Powerful!"</div>
+                  <div class="reel-specs">9:16 • Dark LUT • Kinetic Text</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Money &amp; Mindset Edit</h3>
+                <p class="edit-card-desc">Moody dark-grade reel with sharp velocity cuts &amp; heavy sound design.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20an%20edit%20similar%20to%20%22Love%20is%20Beautiful.%20But%20Money%20is%20Powerful!%22%20(Moody%20%26%20Aesthetic)." target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="glass-card edit-card" data-category="reels-vlogs"
+            data-title="Midnight Iron &amp; Grind — Gym Vlog"
+            data-catlabel="Reels &amp; Vlogs"
+            data-views="310K+ Views"
+            data-specs="Speed Ramp • J-Cut Audio • Glow Halation"
+            data-desc="High-energy gym lifestyle edit combining raw workout ambience, aggressive beat drops, and smooth whip-pan transitions."
+            data-vibe="vibe-gym">
+            <div class="reel-media-box vibe-gym" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Reels &amp; Vlogs</span>
+                  <span class="views-pill">310K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Zero Excuses After Dark"</div>
+                  <div class="reel-specs">9:16 • Gym Motivation • 60 FPS</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Gym &amp; Grind Lifestyle Cut</h3>
+                <p class="edit-card-desc">Fast-paced workout reel with punchy SFX and dynamic speed ramps.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20a%20Gym%20%26%20Lifestyle%20Reel%20edit%20like%20%22Midnight%20Iron%20%26%20Grind%22!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="glass-card edit-card" data-category="lifestyle-bikes-tech"
+            data-title="Night Ride Velocity — Bike Reel"
+            data-catlabel="Lifestyle &amp; Bikes/Tech"
+            data-views="520K+ Views"
+            data-specs="Optical Flow • Motion Blur • Exhaust SFX Layer"
+            data-desc="Sleek bike &amp; street lifestyle showcase using optical-flow speed ramps, neon reflections, and seamless rolling-shot transitions."
+            data-vibe="vibe-bike">
+            <div class="reel-media-box vibe-bike" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Bikes &amp; Lifestyle</span>
+                  <span class="views-pill">520K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Throttle Therapy at 2 AM"</div>
+                  <div class="reel-specs">9:16 • Velocity • Neon Grade</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Bike &amp; Night Ride Edit</h3>
+                <p class="edit-card-desc">Butter-smooth speed ramps synced to beat switches and engine revs.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20a%20Bike%20%2F%20Night%20Ride%20edit%20like%20%22Night%20Ride%20Velocity%22!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="glass-card edit-card" data-category="lifestyle-bikes-tech"
+            data-title="After Effects Desk Setup Tour"
+            data-catlabel="Lifestyle &amp; Bikes/Tech"
+            data-views="260K+ Views"
+            data-specs="Match Cut • Mask Transitions • Crispy Tech SFX"
+            data-desc="Clean RGB desk &amp; editing setup edit featuring masked swipe transitions, crisp whooshes, and glow-accent color grading."
+            data-vibe="vibe-tech">
+            <div class="reel-media-box vibe-tech" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Tech &amp; Setup</span>
+                  <span class="views-pill">260K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Inside the Edit Lab"</div>
+                  <div class="reel-specs">9:16 • Mask Cut • RGB Glow</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Desk &amp; Tech Setup Reveal</h3>
+                <p class="edit-card-desc">Precision match-cuts and clean neon atmosphere for creators &amp; tech pages.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20a%20Tech%20%2F%20Desk%20Setup%20style%20edit!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="glass-card edit-card" data-category="reels-vlogs"
+            data-title="Bachhrawan to Hustle — Daily Mini Vlog"
+            data-catlabel="Reels &amp; Vlogs"
+            data-views="195K+ Views"
+            data-specs="Hook Captions • Pacing Cut • Ambient Foley"
+            data-desc="Tightly paced 45-second daily mini-vlog with retention hooks in the first 2 seconds, crisp voiceover mixing, and dynamic subtitles."
+            data-vibe="vibe-gym">
+            <div class="reel-media-box vibe-gym" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Reels &amp; Vlogs</span>
+                  <span class="views-pill">195K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Day in the Life • Real Routine"</div>
+                  <div class="reel-specs">9:16 • Storytelling • Captions</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Daily Mini-Vlog Storytelling</h3>
+                <p class="edit-card-desc">B-roll storytelling, clean audio ducking, and retention-focused captions.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20a%20Daily%20Vlog%20Reel%20edit%20like%20%22Bachhrawan%20to%20Hustle%22!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 6 -->
+          <article class="glass-card edit-card" data-category="client-work"
+            data-title="Creator Retention Hook — Paid Client Cut"
+            data-catlabel="Client Work"
+            data-views="410K+ Views"
+            data-specs="3D Camera Shake • Hormozi/Clean Captions • SFX Pack"
+            data-desc="Custom paid client edit designed to boost watch-through rate with animated callouts, clean b-roll overlays, and smooth zoom keyframes."
+            data-vibe="vibe-client">
+            <div class="reel-media-box vibe-client" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Client Work</span>
+                  <span class="views-pill">410K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"High-Retention Creator Reel"</div>
+                  <div class="reel-specs">9:16 • Paid Delivery • 24h</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Creator Retention Client Edit</h3>
+                <p class="edit-card-desc">Built for personal brands wanting higher saves, shares &amp; follower growth.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20a%20Paid%20Client%20Reel%20edit%20with%20high-retention%20hooks!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 7 -->
+          <article class="glass-card edit-card" data-category="moody-aesthetic"
+            data-title="Velvet Shadows &amp; Rain Transitions"
+            data-catlabel="Moody &amp; Aesthetic"
+            data-views="290K+ Views"
+            data-specs="Film Grain • Dreamy Glow • Seamless Match Cut"
+            data-desc="Atmospheric slow-burn aesthetic reel blending dreamy light leaks, 35mm film grain, and emotional beat-matched transitions."
+            data-vibe="vibe-moody">
+            <div class="reel-media-box vibe-moody" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Moody &amp; Aesthetic</span>
+                  <span class="views-pill">290K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"Silent Nights. Loud Ambitions."</div>
+                  <div class="reel-specs">9:16 • Film Halation • Slow-Mo</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Velvet Shadows Aesthetic</h3>
+                <p class="edit-card-desc">Cinematic film-look color grading and smooth emotional pacing.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20an%20Aesthetic%20%2F%20Moody%20Reel%20like%20%22Velvet%20Shadows%22!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 8 -->
+          <article class="glass-card edit-card" data-category="client-work"
+            data-title="Brand Drop &amp; Apparel Promo Cut"
+            data-catlabel="Client Work"
+            data-views="175K+ Views"
+            data-specs="Whip Pan • Motion Graphics • Sound FX"
+            data-desc="Commercial short-form promo edit crafted for apparel &amp; lifestyle brands with crisp typography, beat cuts, and product focus."
+            data-vibe="vibe-client">
+            <div class="reel-media-box vibe-client" onclick="openPreviewModal(this.parentElement)">
+              <!-- SWAP MEDIA HERE -->
+              <div class="reel-overlay">
+                <div class="reel-top-tags">
+                  <span class="cat-pill">Client Work</span>
+                  <span class="views-pill">175K+</span>
+                </div>
+                <div class="reel-center-play" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                </div>
+                <div class="reel-caption-area">
+                  <div class="reel-hook-quote">"New Season Visual Drop"</div>
+                  <div class="reel-specs">9:16 • Brand Ad • Motion Text</div>
+                </div>
+              </div>
+            </div>
+            <div class="edit-card-body">
+              <div>
+                <h3 class="edit-card-title">Brand &amp; Product Launch Reel</h3>
+                <p class="edit-card-desc">Sharp product reveals and dynamic motion overlays for modern brands.</p>
+              </div>
+              <div class="edit-card-actions">
+                <button type="button" class="btn btn-secondary btn-sm" onclick="openPreviewModal(this.closest('.edit-card'))">Preview / Details</button>
+                <a class="btn btn-primary btn-sm" href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20need%20a%20Brand%20Promo%20Reel%20edit!" target="_blank" rel="noopener noreferrer">Request Edit</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EDITING SERVICES & PACKAGES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 // Editing Services</span>
+          <h2 class="section-title">What I Cut &amp; <span class="gradient-text">Deliver</span></h2>
+          <p class="section-subtitle">
+            Every edit is tailored to your raw clips, target audience, and trending audio—exported crisp in 1080p/4K ready for Instagram Reels &amp; Shorts.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="glass-card service-card">
+            <div>
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </div>
+              <h3 class="service-title">Viral Instagram Reels &amp; Shorts</h3>
+              <p class="service-desc">Built for maximum 3-second hook retention, replay value, and clean algorithmic pacing.</p>
+              <ul class="service-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Scroll-stopping visual &amp; text hooks</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Frame-accurate beat sync &amp; pacing</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Animated captions &amp; layered sound design (SFX)</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20book%20the%20*Viral%20Instagram%20Reels%20%26%20Shorts*%20editing%20service!" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Book This Style</a>
+          </div>
+
+          <div class="glass-card service-card">
+            <div>
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+              </div>
+              <h3 class="service-title">Daily Vlogs, Gym &amp; Lifestyle Edits</h3>
+              <p class="service-desc">Turn everyday raw footage, workouts, or rides into high-energy, watchable mini-stories.</p>
+              <ul class="service-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Smooth speed ramps &amp; J/L-cut audio flow</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Clean color correction &amp; stabilization</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Engaging B-roll rhythm for fitness &amp; bikes</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20book%20the%20*Daily%20Vlogs%2C%20Gym%20%26%20Lifestyle%20Edits*%20service!" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Book This Style</a>
+          </div>
+
+          <div class="glass-card service-card">
+            <div>
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a7 7 0 0 0 0 14 7 7 0 0 0 0-14z"/></svg>
+              </div>
+              <h3 class="service-title">Aesthetic &amp; Moody Transitions</h3>
+              <p class="service-desc">Signature dark-tone visuals, glow halation, and emotional pacing that stand out on feeds.</p>
+              <ul class="service-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Custom dark/moody LUTs &amp; film grain</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Seamless mask &amp; match-cut transitions</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Deep bass risers &amp; atmospheric audio blend</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20book%20the%20*Aesthetic%20%26%20Moody%20Transitions*%20editing%20service!" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Book This Style</a>
+          </div>
+
+          <div class="glass-card service-card">
+            <div>
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3 class="service-title">Custom / Paid Client Edits</h3>
+              <p class="service-desc">Dedicated editing support for creators, influencers, and brands needing reliable quality.</p>
+              <ul class="service-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Fast turnaround (24–48 hrs standard)</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Included revisions to lock your exact vision</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Monthly bulk reel packages &amp; custom briefs</li>
+              </ul>
+            </div>
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20book%20a%20*Custom%20%2F%20Paid%20Client%20Edit*!" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Book This Style</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CLIENT TRUST & HIGHLIGHTS ("CLIENTS & PROOF") -->
+    <section id="client-proof" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 // Clients &amp; Proof</span>
+          <h2 class="section-title">Story Highlights &amp; <span class="gradient-text">Booking Flow</span></h2>
+          <p class="section-subtitle">
+            Transparent, creator-friendly workflow straight from Instagram &amp; WhatsApp—no complicated agency delays.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <div class="glass-card highlight-card">
+            <div class="story-ring">
+              <div class="story-ring-inner">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+            </div>
+            <span class="highlight-tag">Highlight 01</span>
+            <h3 class="highlight-title">Paid Editing</h3>
+            <p class="highlight-text">Clear pricing per reel or monthly pack. Lock your slot on WhatsApp, send clips via Drive/WhatsApp, and get studio-grade output.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="story-ring">
+              <div class="story-ring-inner">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+            </div>
+            <span class="highlight-tag">Highlight 02</span>
+            <h3 class="highlight-title">Client Requests</h3>
+            <p class="highlight-text">Got a specific reference reel or trending audio? Drop the link—every transition, text style, and LUT is matched to your taste.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="story-ring">
+              <div class="story-ring-inner">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+            </div>
+            <span class="highlight-tag">Highlight 03</span>
+            <h3 class="highlight-title">Edit Clients</h3>
+            <p class="highlight-text">Trusted by fitness creators, daily vloggers, bike pages, and emerging brands across India for consistent retention-first reels.</p>
+          </div>
+
+          <div class="glass-card highlight-card">
+            <div class="story-ring">
+              <div class="story-ring-inner">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+            </div>
+            <span class="highlight-tag">Highlight 04</span>
+            <h3 class="highlight-title">Setup / Workflow</h3>
+            <p class="highlight-text">Edited on high-precision After Effects, Premiere Pro &amp; CapCut pipelines—color graded and exported in crisp high-bitrate 9:16.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section id="faq" class="section" style="padding-top: 28px;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 // Quick Answers</span>
+          <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="glass-card faq-item open">
+            <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+              <span>How do I send my raw clips for editing?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-content">
+              You can send your raw clips directly as a Google Drive link, Telegram file, or WhatsApp Document (to keep original quality) right after messaging on <strong>+91 95807 25426</strong>.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+              <span>How fast will I get my final edited reel?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-content">
+              Standard Reels and Shorts are delivered within <strong>24 to 48 hours</strong>. Urgent / priority same-day edits are also available depending on slot availability.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+              <span>Can I request changes or revisions?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-content">
+              Yes! Every paid edit includes revision rounds for pacing tweaks, caption edits, or audio/color adjustments until you are 100% happy to post.
+            </div>
+          </div>
+
+          <div class="glass-card faq-item">
+            <button type="button" class="faq-trigger" onclick="toggleFaq(this)">
+              <span>Do you offer monthly reel packs for creators?</span>
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </button>
+            <div class="faq-content">
+              Yes, discounted weekly and monthly bundles are available if you post regularly (Reels, Gym, Daily Vlogs, or Brand content). Message on WhatsApp for custom pack rates.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SIMPLE BOOKING & CONTACT SECTION -->
+    <section id="book" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 // Direct Booking</span>
+          <h2 class="section-title">Ready to Drop Your <span class="gradient-text">Next Viral Reel?</span></h2>
+          <p class="section-subtitle">
+            Skip the back-and-forth. Build your brief below or message directly on WhatsApp to lock your edit slot.
+          </p>
+        </div>
+
+        <div class="booking-grid">
+          <div class="glass-card booking-info-card">
+            <div>
+              <span class="mono-tag" style="color:var(--cyan);display:block;margin-bottom:10px;">FASTEST RESPONSE ON WHATSAPP</span>
+              <h3 style="font-size:clamp(1.35rem,2.4vw,1.6rem);margin-bottom:12px;">Book Directly with Himanshu</h3>
+              <p style="color:var(--text-secondary);font-size:0.94rem;margin-bottom:20px;">
+                Based in Bachhrawan • Working with creators &amp; brands everywhere.
+              </p>
+
+              <div class="wa-number-box">
+                <span style="font-size:0.8rem;color:#a7f3d0;font-weight:600;">Official Booking WhatsApp</span>
+                <span class="wa-number">+91 95807 25426</span>
+                <span style="font-size:0.78rem;color:var(--text-secondary);">Tap below to open chat immediately</span>
+              </div>
+            </div>
+
+            <div class="steps-list">
+              <div class="step-row">
+                <div class="step-num">1</div>
+                <div>
+                  <strong style="display:block;font-size:0.95rem;">Pick your edit vibe</strong>
+                  <span style="font-size:0.84rem;color:var(--text-secondary);">Choose Moody, Gym/Vlog, Bike/Tech, or share a reference reel.</span>
+                </div>
+              </div>
+              <div class="step-row">
+                <div class="step-num">2</div>
+                <div>
+                  <strong style="display:block;font-size:0.95rem;">Send raw clips on WhatsApp</strong>
+                  <span style="font-size:0.84rem;color:var(--text-secondary);">Share via Google Drive link or WhatsApp Document in full quality.</span>
+                </div>
+              </div>
+              <div class="step-row">
+                <div class="step-num">3</div>
+                <div>
+                  <strong style="display:block;font-size:0.95rem;">Get your final edit</strong>
+                  <span style="font-size:0.84rem;color:var(--text-secondary);">Receive your crisp 9:16 export ready to upload and blow up.</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/919580725426?text=Hi%20Himanshu%2C%20I%20want%20to%20get%20an%20edit%20done!" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Message +91 95807 25426 on WhatsApp</span>
+            </a>
+          </div>
+
+          <div class="glass-card brief-builder-card">
+            <h3 style="font-size:clamp(1.2rem,2.2vw,1.38rem);margin-bottom:6px;">Interactive Quick-Brief Builder</h3>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:20px;">
+              Fill in your details—this automatically builds a clean WhatsApp message link for you.
+            </p>
+
+            <form class="form-grid" onsubmit="sendBriefToWhatsApp(event)">
+              <div class="form-group">
+                <label class="form-label" for="briefName">Your Name / Instagram Handle</label>
+                <input class="form-input" id="briefName" type="text" placeholder="e.g. Aarav (@aarav_fitness)" oninput="updateBriefPreview()" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="briefType">Edit Type / Vibe</label>
+                <select class="form-select" id="briefType" onchange="updateBriefPreview()">
+                  <option value="Viral Instagram Reel / Short">Viral Instagram Reel / Short</option>
+                  <option value="Moody &amp; Aesthetic Edit">Moody &amp; Aesthetic Edit</option>
+                  <option value="Daily Vlog / Gym &amp; Lifestyle">Daily Vlog / Gym &amp; Lifestyle</option>
+                  <option value="Bike / Tech Setup Reel">Bike / Tech Setup Reel</option>
+                  <option value="Custom / Paid Client Package">Custom / Paid Client Package</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="briefNotes">Notes / Reference Link / Music Vibe</label>
+                <textarea class="form-textarea" id="briefNotes" placeholder="Tell me about your clips, duration, song preference, or paste a reference reel link..." oninput="updateBriefPreview()"></textarea>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">Live WhatsApp Message Preview</span>
+                <div class="wa-preview-box" id="briefPreview">
+                  Hi Himanshu, I'm [Your Name]. I want to get a Viral Instagram Reel / Short done!
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                <span>Send Brief on WhatsApp</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div style="font-family:var(--font-display);font-weight:800;font-size:1.06rem;margin-bottom:4px;">
+          HIMANSHU EDITZ <span style="color:var(--cyan);font-family:var(--font-mono);font-size:0.84rem;">• @official_himanshu_01x</span>
+        </div>
+        <div style="font-size:0.84rem;color:var(--text-secondary);">
+          Based in Bachhrawan • 32.5K+ Followers • 1,590+ Posts • High-Retention Video &amp; Reel Editing
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://instagram.com/official_himanshu_01x" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>Instagram</span>
+        </a>
+        <a href="https://wa.me/919580725426" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span>WhatsApp (+91 95807 25426)</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PREVIEW / DETAILS MODAL -->
+  <div class="modal-backdrop" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="modalEditTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" id="modalEditCat" style="color:var(--cyan);">CATEGORY</span>
+          <h3 id="modalEditTitle" style="font-size:clamp(1.1rem,2.5vw,1.32rem);">Edit Preview</h3>
+        </div>
+        <button type="button" class="modal-close" onclick="closePreviewModal()" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-preview-grid">
+        <div class="modal-reel-frame vibe-moody" id="modalReelFrame">
+          <!-- SWAP MEDIA HERE -->
+          <div style="position:relative;z-index:2;">
+            <span class="views-pill" id="modalViewsPill" style="margin-bottom:8px;display:inline-flex;">480K+ Views</span>
+            <p style="font-size:0.78rem;color:#d4d4d8;">9:16 Reel Preview Placeholder — swap with your &lt;video&gt; source in HTML.</p>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <p id="modalEditDesc" style="color:var(--text-secondary);font-size:0.94rem;line-height:1.6;"></p>
+            <div class="spec-badges" id="modalSpecBadges"></div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a id="modalWaBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+              <span>Request Similar Edit on WhatsApp</span>
+            </a>
+            <button type="button" class="btn btn-secondary" style="width:100%;" onclick="closePreviewModal()">Back to Edit Vault</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK WHATSAPP INQUIRY MODAL -->
+  <div class="modal-backdrop" id="waModal" role="dialog" aria-modal="true" aria-labelledby="waModalTitle">
+    <div class="modal-panel" style="max-width:480px;">
+      <div class="modal-header">
+        <div>
+          <span class="mono-tag" style="color:var(--cyan);">DIRECT WHATSAPP BOOKING</span>
+          <h3 id="waModalTitle" style="font-size:clamp(1.15rem,2.5vw,1.32rem);">Start an Edit Inquiry</h3>
+        </div>
+        <button type="button" class="modal-close" onclick="closeWaModal()" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <form class="form-grid" onsubmit="sendModalWa(event)">
+        <div class="form-group">
+          <label class="form-label" for="modalName">Your Name / Handle</label>
+          <input class="form-input" id="modalName" type="text" placeholder="e.g. Rohan (@rohan_vlogs)" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalStyle">Which Edit Style?</label>
+          <select class="form-select" id="modalStyle">
+            <option value="Viral Instagram Reel">Viral Instagram Reel</option>
+            <option value="Moody &amp; Aesthetic Edit">Moody &amp; Aesthetic Edit</option>
+            <option value="Gym / Daily Vlog Edit">Gym / Daily Vlog Edit</option>
+            <option value="Bike / Tech Setup Edit">Bike / Tech Setup Edit</option>
+            <option value="Paid / Monthly Client Edit">Paid / Monthly Client Edit</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modalMsg">Quick Note (Optional)</label>
+          <textarea class="form-textarea" id="modalMsg" placeholder="Clip count, song idea, or deadline..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">
+          Open WhatsApp (+91 95807 25426)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const WA_PHONE = "919580725426";
+
+    // Mobile Drawer Toggle
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileDrawer = document.getElementById("mobileDrawer");
+
+    mobileMenuBtn.addEventListener("click", () => {
+      const isOpen = mobileDrawer.classList.toggle("open");
+      mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    function closeMobileMenu() {
+      mobileDrawer.classList.remove("open");
+      mobileMenuBtn.setAttribute("aria-expanded", "false");
+    }
+
+    // Close mobile drawer automatically if viewport widens to desktop
+    window.addEventListener("resize", () => {
+      if (window.innerWidth >= 900) closeMobileMenu();
+    });
+
+    // Category Filter Tabs ("Edit Vault")
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const editCards = document.querySelectorAll(".edit-card");
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterButtons.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const selected = btn.getAttribute("data-filter");
+        editCards.forEach((card) => {
+          const cat = card.getAttribute("data-category");
+          if (selected === "all" || cat === selected) {
+            card.classList.remove("hidden");
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+      });
+    });
+
+    // Preview / Details Modal
+    const previewModal = document.getElementById("previewModal");
+
+    function openPreviewModal(card) {
+      const title = card.getAttribute("data-title");
+      const cat = card.getAttribute("data-catlabel");
+      const views = card.getAttribute("data-views");
+      const specs = card.getAttribute("data-specs");
+      const desc = card.getAttribute("data-desc");
+      const vibe = card.getAttribute("data-vibe");
+
+      document.getElementById("modalEditTitle").textContent = title;
+      document.getElementById("modalEditCat").textContent = cat;
+      document.getElementById("modalViewsPill").textContent = views;
+      document.getElementById("modalEditDesc").textContent = desc;
+
+      const frame = document.getElementById("modalReelFrame");
+      frame.className = "modal-reel-frame " + vibe;
+
+      const badgeContainer = document.getElementById("modalSpecBadges");
+      badgeContainer.innerHTML = "";
+      specs.split("•").forEach((item) => {
+        const span = document.createElement("span");
+        span.className = "spec-badge";
+        span.textContent = item.trim();
+        badgeContainer.appendChild(span);
+      });
+
+      const msg = `Hi Himanshu, I saw "${title}" (${cat}) on your portfolio and want a similar edit!`;
+      document.getElementById("modalWaBtn").href = `https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`;
+
+      previewModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closePreviewModal() {
+      previewModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    // WhatsApp Quick Inquiry Modal
+    const waModal = document.getElementById("waModal");
+
+    function openWaModal() {
+      waModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeWaModal() {
+      waModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function sendModalWa(e) {
+      e.preventDefault();
+      const name = document.getElementById("modalName").value.trim();
+      const style = document.getElementById("modalStyle").value;
+      const notes = document.getElementById("modalMsg").value.trim();
+
+      let text = `Hi Himanshu, I'm ${name}. I want to book a *${style}* edit!`;
+      if (notes) text += `\n\nNotes: ${notes}`;
+
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+      closeWaModal();
+    }
+
+    // FAQ Accordion
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle("open");
+    }
+
+    // Quick-Brief Builder
+    function buildBriefMessage() {
+      const name = document.getElementById("briefName").value.trim() || "[Your Name]";
+      const type = document.getElementById("briefType").value;
+      const notes = document.getElementById("briefNotes").value.trim();
+
+      let msg = `Hi Himanshu, I'm ${name}. I want to get a *${type}* done!`;
+      if (notes) {
+        msg += ` Notes/Reference: ${notes}`;
+      }
+      return msg;
+    }
+
+    function updateBriefPreview() {
+      document.getElementById("briefPreview").textContent = buildBriefMessage();
+    }
+
+    function sendBriefToWhatsApp(e) {
+      e.preventDefault();
+      const msg = buildBriefMessage();
+      window.open(`https://wa.me/${WA_PHONE}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    // Close modals on backdrop click or Escape key
+    [previewModal, waModal].forEach((modal) => {
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          closePreviewModal();
+          closeWaModal();
+        }
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closePreviewModal();
+        closeWaModal();
+      }
+    });
+  </script>
+</body>
+</html>
